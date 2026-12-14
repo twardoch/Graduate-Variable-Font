@@ -27,20 +27,20 @@ Every axis below is live in the shipped font. Defaults land on the upright
 `Regular`. The `min`/`max` columns are the design space you can interpolate
 across in any app that speaks variable fonts.
 
-| Tag  | Name         | Min | Default | Max | What it does |
-|------|--------------|----:|--------:|----:|--------------|
-| XOPQ | Weight       | 100 | 100     | 900 | Stem thickness, thin to black |
-| XTRA | Width        | 100 | 400     | 800 | Counter width, condensed to expanded |
-| OPSZ | Optical Size |   8 | 16      |  16 | Fine adjustments for small sizes |
-| GRAD | Grade        |   0 | 0       |  20 | Weight shift without reflow |
-| CNTR | Contrast     |   0 | 0       | 100 | Thick/thin stroke modulation |
-| SERF | Serif        |   0 | 0       |  30 | Grows serifs onto the block forms |
-| SELE | Largo Serif  | -20 | 0       |   0 | Serif length |
-| YOPQ | Yopaque      | 100 | 100     | 800 | Horizontal stem thickness |
-| YTRA | Ytrans       | 750 | 750     | 850 | Vertical proportions |
-| YTAS | Ytas         |   0 | 0       |  50 | Ascender height |
-| YTLC | Ytlc         | 650 | 650     | 750 | Lowercase (x-height) |
-| YTDE | Ytde         |   0 | 0       |  50 | Descender depth |
+| Tag  | Name         | Min | Default | Max | What it does                         |
+| ---- | ------------ | --: | ------: | --: | ------------------------------------ |
+| XOPQ | Weight       | 100 |     100 | 900 | Stem thickness, thin to black        |
+| XTRA | Width        | 100 |     400 | 800 | Counter width, condensed to expanded |
+| OPSZ | Optical Size |   8 |      16 |  16 | Fine adjustments for small sizes     |
+| GRAD | Grade        |   0 |       0 |  20 | Weight shift without reflow          |
+| CNTR | Contrast     |   0 |       0 | 100 | Thick/thin stroke modulation         |
+| SERF | Serif        |   0 |       0 |  30 | Grows serifs onto the block forms    |
+| SELE | Largo Serif  | -20 |       0 |   0 | Serif length                         |
+| YOPQ | Yopaque      | 100 |     100 | 800 | Horizontal stem thickness            |
+| YTRA | Ytrans       | 750 |     750 | 850 | Vertical proportions                 |
+| YTAS | Ytas         |   0 |       0 |  50 | Ascender height                      |
+| YTLC | Ytlc         | 650 |     650 | 750 | Lowercase (x-height)                 |
+| YTDE | Ytde         |   0 |       0 |  50 | Descender depth                      |
 
 The 27 named instances cover a weight ladder (Thin → Black) crossed with three
 widths (Condensed, Regular, Expanded). Any point between them is reachable by

@@ -5,6 +5,7 @@ All notable changes to the Graduate Variable Font project are recorded here.
 ## [Unreleased] — 2026 modernization pass
 
 ### Added
+
 - `tools/validate_font.py` — a self-contained `fontTools` check that parses the
   built variable font, confirms all twelve axes are present, and verifies every
   named instance sits inside its axis range. Runs locally (`uv run`) and in CI.
@@ -13,12 +14,14 @@ All notable changes to the Graduate Variable Font project are recorded here.
 - `CHANGELOG.md`, `TODO.md` — project history and forward-looking task list.
 
 ### Changed
+
 - Rewrote `README.md`: replaced the upstream boilerplate with a ground-truth axis
   table (tags, ranges, defaults read from the binary), build and validation
   instructions, and corrected links to point at the `twardoch` fork rather than
   the upstream `etunni` repository. The older date-stamped history moved here.
 
 ### Notes
+
 - No design changes. The font sources (`sources/GRADUATE-2019.vfc`) and the built
   `GRADUATE.ttf` binaries are untouched — the product itself is unchanged.
 - Validation evidence: `python tools/validate_font.py` reports both tracked TTFs
